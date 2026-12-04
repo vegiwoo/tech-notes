@@ -8,6 +8,7 @@
 - `secrets.md` — секреты, что куда нельзя
 - `database.md` — Postgres, миграции, индексы, миграции без даунтайма
 - `observability.md` — логи, метрики, трассировка
+- `hashing-and-pseudonymization.md` — sha1 без соли vs pepper + sha256: когда что применять
 
 ## Ориентир
 
