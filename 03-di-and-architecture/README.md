@@ -7,6 +7,7 @@
 - `layers.md` — domain / application / infrastructure
 - `ports-and-adapters.md` — порты и адаптеры, зачем нужны
 - `service-decomposition.md` — признаки, что сервис пора делить
+- `data-flow-layers.md` — поток обработки данных по слоям: ввод → приложение → домен → хранение
 - `transactions.md` — границы транзакций, unit of work
 
 ## Ориентир
