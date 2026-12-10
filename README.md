@@ -23,6 +23,7 @@
 - `06-infra/ci.md` — CI: линтеры только на PR в main, тесты зелёные всегда
 - `01-python/style.md` — ruff, mypy, запуск через `--extra dev`
 - `02-testing/coverage.md` — покрытие по методам (порог 75%), а не по строкам
+- `03-di-and-architecture/data-flow-layers.md` — поток обработки данных: ввод → приложение → домен → хранение
 
 ## Правила ведения
 
